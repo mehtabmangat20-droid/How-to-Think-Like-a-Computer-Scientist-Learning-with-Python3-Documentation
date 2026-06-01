@@ -31,7 +31,7 @@ for i in xs:
     if i >= 200:
         alex.color("white", "red")
     elif 100 < i < 200 :
-        alex.color("white")
+        alex.color("white", "yellow")
     else:
         alex.color("white","green")    
     bar(alex, i)    
